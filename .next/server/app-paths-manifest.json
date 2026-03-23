@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/services/3d-walkthrough-videos/page": "app/services/3d-walkthrough-videos/page.js",
+  "/portfolio/page": "app/portfolio/page.js"
+}
